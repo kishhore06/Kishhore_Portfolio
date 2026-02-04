@@ -105,3 +105,26 @@ document.getElementById("contactForm").addEventListener("submit", function (e) {
     });
 });
 
+/* THEME TOGGLE */
+const toggleBtn = document.getElementById("themeToggle");
+
+toggleBtn.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+
+  if (document.body.classList.contains("dark")) {
+    toggleBtn.innerText = "☀️ Light";
+  } else {
+    toggleBtn.innerText = "🌙 Dark";
+  }
+});
+
+/* PROJECT CLICK → OPEN GITHUB */
+document.querySelectorAll(".project-card").forEach(card => {
+  card.addEventListener("click", () => {
+    const gitLink = card.getAttribute("data-git");
+    if (gitLink) {
+      window.open(gitLink, "_blank");
+    }
+  });
+});
+

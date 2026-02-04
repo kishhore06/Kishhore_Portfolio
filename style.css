@@ -43,6 +43,9 @@ html,body{
   justify-content:space-between;
   padding: 14px 0;
 }
+.section {
+  scroll-margin-top: 90px;
+}
 
 .brand{
   display:flex;
@@ -666,3 +669,52 @@ html,body{
     display:block;
   }
 }
+
+/* ================================
+   DARK THEME (Improved Visibility)
+================================ */
+body.dark {
+  /* Background */
+  --bg: #0b1120;
+
+  /* Card / Glass Surfaces */
+  --card: rgba(30, 41, 59, 0.92);
+
+  /* Main Text */
+  --text: #f8fafc;
+
+  /* Muted Text */
+  --muted: #cbd5e1;
+
+  /* Borders / Lines */
+  --line: rgba(255, 255, 255, 0.18);
+
+  /* Accent Colors */
+  --accent: #38bdf8;
+  --accent2: #2dd4bf;
+
+  /* Shadow */
+  --shadow: 0 14px 45px rgba(0, 0, 0, 0.55);
+}
+
+/* NAV LINKS DARK FIX */
+body.dark .nav-link {
+  color: var(--muted);
+}
+
+body.dark .nav-link:hover,
+body.dark .nav-link.active {
+  color: var(--accent);
+}
+
+/* BUTTON FIX */
+body.dark .btn.ghost {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+}
+
+body.dark .btn.outline {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
